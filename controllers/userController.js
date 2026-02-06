@@ -23,6 +23,7 @@ class UserController {
             const search = req.query.search;
 
             let result;
+            // este comentario es para subir un cambio
 
             if (search) {
                 // Si hay parámetro de búsqueda, buscar por nombre
